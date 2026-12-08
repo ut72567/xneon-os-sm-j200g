@@ -1,0 +1,87 @@
+{
+  "brand": {
+    "name": "XNEON OS",
+    "version": "1.0",
+    "organization": "XNEON Technologies",
+    "founder_ceo": "Shivansh Ranjan Tripathi",
+    "lead_developer": "Shivansh Ranjan Tripathi",
+    "philosophy": "WE INVENT.",
+    "target_device": "Samsung Galaxy J2 (SM-J200G)",
+    "display": {
+      "width_px": 540,
+      "height_px": 960,
+      "density_dpi": 240,
+      "density_bucket": "hdpi",
+      "panel_type": "Super AMOLED"
+    }
+  },
+  "colors": {
+    "background_oled": "#000000",
+    "background_deep": "#05070B",
+    "surface_primary": "#0B0E14",
+    "surface_secondary": "#121722",
+    "surface_elevated": "#1A2130",
+    "surface_card_border": "#222C3F",
+    "accent_primary": "#00E5FF",
+    "accent_primary_pressed": "#00B8D4",
+    "accent_primary_subtle": "#1A00E5FF",
+    "accent_secondary": "#00F5A0",
+    "accent_violet": "#7C4DFF",
+    "accent_solar": "#FFAB00",
+    "accent_crimson": "#FF3D71",
+    "text_primary": "#F4F7FB",
+    "text_secondary": "#9AA8BE",
+    "text_tertiary": "#64748B",
+    "text_on_accent": "#041016",
+    "divider": "#1D2636",
+    "status_success": "#00E676",
+    "status_warning": "#FFB020",
+    "status_error": "#FF4D6D"
+  },
+  "typography": {
+    "primary_family": "sans-serif",
+    "display_family": "sans-serif-medium",
+    "mono_family": "monospace",
+    "sizes_sp": {
+      "display": 30,
+      "headline": 22,
+      "title": 18,
+      "subtitle": 15,
+      "body": 14,
+      "caption": 12,
+      "overline": 11
+    }
+  },
+  "shape": {
+    "corner_radius_sm_dp": 8,
+    "corner_radius_md_dp": 12,
+    "corner_radius_lg_dp": 16,
+    "corner_radius_pill_dp": 24,
+    "stroke_width_dp": 1
+  },
+  "spacing_dp": {
+    "xs": 4,
+    "sm": 8,
+    "md": 16,
+    "lg": 20,
+    "xl": 28
+  },
+  "elevation_dp": {
+    "flat": 0,
+    "card": 2,
+    "sheet": 6,
+    "dialog": 8
+  },
+  "animation_ms": {
+    "fast": 140,
+    "standard": 220,
+    "emphasized": 300,
+    "boot_fps": 30
+  },
+  "icons": {
+    "system_dp": 24,
+    "settings_badge_dp": 36,
+    "launcher_dp": 48,
+    "qs_tile_dp": 48
+  }
+}

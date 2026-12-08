@@ -1,0 +1,20 @@
+# Large upstream baseline & unpacked/intermediate build artifacts
+lineage-17.1-*.zip
+XNEON-OS/baseline_unpacked/
+XNEON-OS/work/
+XNEON-OS/releases/*.zip
+
+# Private signing keys (NEVER commit private keys or keystores to Git)
+XNEON-OS/keys/*.pk8
+XNEON-OS/keys/*.key.pem
+XNEON-OS/keys/*.p12
+XNEON-OS/keys/*.jks
+XNEON-OS/keys/*.keystore
+
+# Python & temporary build outputs
+__pycache__/
+*.py[cod]
+*.unsigned.apk
+*.jar.zip
+*.tmp
+.DS_Store
